@@ -578,50 +578,26 @@ This demonstrates the complete simulated infrastructure incident lifecycle.
 
 ## 11. Application Screenshots
 
-### 11.1 Command Center
+### 1. Command Center
+![Command Center](screenshots/01-command-center.png)
 
-![alt text](image.png)
+### 2. Infrastructure Inventory
+![Infrastructure Inventory](screenshots/02-infrastructure.png)
 
-Centralized infrastructure health dashboard with resource statistics, active alerts, incidents, and performance summaries.
+### 3. Live Monitoring
+![Live Monitoring](screenshots/03-live-monitoring.png)
 
-### 11.2 Infrastructure Inventory
+### 4. Alert Intelligence
+![Alert Intelligence](screenshots/04-alert-intelligence.png)
 
-![alt text](image-1.png)
+### 5. Dependency Mapping
+![Dependency Mapping](screenshots/05-dependency-map.png)
 
-Infrastructure resource registration and management interface.
+### 6. Incident Management
+![Incident Management](screenshots/06-incident-management.png)
 
-### 11.3 Live Monitoring
-
-![alt text](image-2.png)
-
-Infrastructure telemetry visualization and monitoring simulation.
-
-### 11.4 Alert Intelligence
-
-![alt text](image-3.png)
-
-Threshold-based alert generation, severity classification, and acknowledgement.
-
-### 11.5 Dependency Mapping
-
-![alt text](image-4.png)
-
-Interactive infrastructure dependency graph and impact analysis.
-
-### 11.6 Incident Management
-
-![alt text](image-5.png)
-
-Incident tracking, assignment, investigation, and recovery management.
-
-### 11.7 Audit & Activity
-
-![alt text](image-6.png)
-
-Centralized audit timeline showing infrastructure activities.
-
----
-
+### 7. Audit and Activity
+![Audit and Activity](screenshots/07-audit-activity.png)
 ## 12. Error Handling and Validation
 
 CloudPulse implements centralized backend error handling.
