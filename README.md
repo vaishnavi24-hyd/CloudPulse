@@ -759,6 +759,25 @@ https://github.com/vaishnavi24-hyd/CloudPulse
 
 ---
 
+### Automated Testing
+
+CloudPulse uses Vitest and Supertest for backend API testing.
+
+**Test coverage currently implemented:**
+- API health-check endpoint (`GET /api/health`).
+- Verifies HTTP 200 response.
+- Verifies the response contains `success: true`.
+
+**Test execution:**
+
+Run from the `server` directory:
+
+```bash
+npm test
+```
+
+**Latest result:** 1 test passed, 0 failed.
+
 ## 18. Conclusion
 
 CloudPulse demonstrates how a modular MERN-stack application can bring infrastructure inventory, monitoring, alert management, incident tracking, dependency analysis, and audit activities into a centralized platform.
